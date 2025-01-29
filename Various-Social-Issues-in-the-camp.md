@@ -1,5 +1,5 @@
 
-_ **Introduction**_
+_Introduction_
 
 Pagirinya Refugee Settlement in northern Uganda hosts a significant number of displaced youth who face unique social challenges. These challenges often stem from limited educational opportunities, economic hardships, and the psychological impact of displacement. At the same time, community networks and support systems within the settlement offer potential pathways for resilience and growth.  
 
