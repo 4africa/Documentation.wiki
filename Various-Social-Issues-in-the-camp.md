@@ -9,7 +9,8 @@ In the context of adolescence, peer pressure can be extreme, as many young peopl
 
 To overcome the peer pressure do have positive effects, such as encouraging healthy behaviours or fostering a sense of community, its adverse effects must be recognised by parents and teachers, who are responsible for guiding young adults to improve.
 
-_ **What are The Causes of Peer Pressure?**_
+**_What are The Causes of Peer Pressure?_**
+
 There are several reasons, from scientific to social, that show why teenagers are vulnerable to peer pressure.
 
 _ **Developmental Changes In The Teenage Brain**_
