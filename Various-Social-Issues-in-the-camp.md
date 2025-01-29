@@ -1,5 +1,5 @@
 
-_Introduction_
+**_Introduction_**
 
 Pagirinya Refugee Settlement in northern Uganda hosts a significant number of displaced youth who face unique social challenges. These challenges often stem from limited educational opportunities, economic hardships, and the psychological impact of displacement. At the same time, community networks and support systems within the settlement offer potential pathways for resilience and growth.  
 
@@ -13,8 +13,10 @@ To overcome the peer pressure do have positive effects, such as encouraging heal
 
 There are several reasons, from scientific to social, that show why teenagers are vulnerable to peer pressure.
 
-_ **Developmental Changes In The Teenage Brain**_
+**_Developmental Changes In The Teenage Brain_**
+
 The prefrontal cortex in the brain, which is responsible for decision-making and impulse control, still develops during adolescence. This means that teenagers are more likely to engage in risky behaviours because they do not fully understand the consequences of their actions.
 
-_ **A Desire For Social Acceptance**_
+**_A Desire For Social Acceptance_**
+
 As numerous teen and coming-of-age films and television shows have demonstrated, youth is a time when people seek to establish their identities and gain social status. Thus, they may be more likely to conform to social norms and engage in popular or socially accepted behaviours.
